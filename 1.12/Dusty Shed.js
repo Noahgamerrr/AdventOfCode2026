@@ -3,7 +3,7 @@ const fs = require("fs");
 const input = fs.readFileSync("./input.txt").toString();
 const lines = input.split("\r\n");
 const occurrences = lines.reduce((acc, curr) => {
-    acc[curr] ??= 1;
+    acc[curr] ??= 0;
     acc[curr]++;
     return acc;
 }, {});
